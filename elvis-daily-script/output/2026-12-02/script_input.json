@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-02",
+  "topic": "Elvis and James Brown — the mutual respect between the two Kings",
+  "grade": "A+",
+  "script": "In 1966, in a crowded Hollywood nightclub, Elvis Presley refused to let James Brown be brought to his table. The King insisted on going to him. Memphis disc jockey George Klein had arranged the meeting, at a Jackie Wilson show. From that night on, Klein said, they were fast friends. They shared a love of rock and roll, and of the old spirituals and gospel songs. Klein watched the two men sing gospel together through the night. Brown later said Elvis kept him from being number one. It only made him try harder, he said, and he loved him for it. In August 1977, after Elvis died, Brown asked to attend the private viewing at Graceland. He sat motionless in a corner of the living room for a long while. Then he joined the other mourners. He would later write: I wasn't just a fan. I was his brother.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "In 1966, in a crowded Hollywood nightclub, Elvis Presley refused to let James Brown be brought to his table. The King insisted on going to him.",
+      "visual_direction": "A crowded 1966 Hollywood nightclub, smoke curling through stage light over empty-seated tables, black and white documentary photograph, charged and expectant mood."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "Memphis disc jockey George Klein had arranged the meeting, at a Jackie Wilson show. From that night on, Klein said, they were fast friends.",
+      "visual_direction": "A Memphis radio booth in the mid-1960s, a microphone and turntable under a single desk lamp, black and white documentary photograph, warm and quiet."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "They shared a love of rock and roll, and of the old spirituals and gospel songs. Klein watched the two men sing gospel together through the night.",
+      "visual_direction": "An old Southern country church interior, sunlight slanting across wooden pews and an open hymnal, black and white documentary photograph, reverent stillness."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "Brown later said Elvis kept him from being number one. It only made him try harder, he said, and he loved him for it.",
+      "visual_direction": "A grand piano in a dim 1960s living room late at night, sheet music scattered and a lamp glowing low, black and white documentary photograph, intimate and alive."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "In August 1977, after Elvis died, Brown asked to attend the private viewing at Graceland.",
+      "visual_direction": "The white-columned front of Graceland in August 1977 under a heavy overcast sky, mourners gathered at the gates, black and white documentary photograph, hushed grief."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "He sat motionless in a corner of the living room for a long while. Then he joined the other mourners.",
+      "visual_direction": "An empty chair in the corner of a formal 1970s living room, afternoon light fading through drawn curtains, black and white documentary photograph, motionless sorrow."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "He would later write: I wasn't just a fan. I was his brother.",
+      "visual_direction": "Two pairs of stage shoes resting side by side on a darkened wooden stage floor, a single spotlight above, black and white documentary photograph, tender finality."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Elvis and James Brown met in 1966 at a Jackie Wilson show in a Hollywood nightclub, arranged by George Klein",
+      "url": "https://www.elvis.com.au/presley/james-brown-and-elvis-presley.shtml"
+    },
+    {
+      "claim": "Elvis declined to have Brown brought to his table and asked to go to Brown instead (George Klein's account)",
+      "url": "https://americansongwriter.com/james-brown-on-the-rock-icon-who-opened-doors-for-him-while-simultaneously-keeping-him-from-being-number-one"
+    },
+    {
+      "claim": "George Klein was a Memphis disc jockey and longtime Elvis friend",
+      "url": "https://www.elvis.com.au/presley/interview-george-klein.shtml"
+    },
+    {
+      "claim": "Klein: 'From that night on, they were fast friends'",
+      "url": "https://americansongwriter.com/james-brown-on-the-rock-icon-who-opened-doors-for-him-while-simultaneously-keeping-him-from-being-number-one"
+    },
+    {
+      "claim": "The two bonded over rock 'n' roll and a mutual love of spirituals and gospel music",
+      "url": "https://americansongwriter.com/james-brown-on-the-rock-icon-who-opened-doors-for-him-while-simultaneously-keeping-him-from-being-number-one"
+    },
+    {
+      "claim": "Klein witnessed occasions when Brown and Elvis spent the night singing gospel songs together",
+      "url": "https://www.elvis.com.au/presley/james-brown-and-elvis-presley.shtml"
+    },
+    {
+      "claim": "Brown said Elvis kept him from being number one, that it made him try harder, and that he loved him for it",
+      "url": "https://americansongwriter.com/james-brown-on-the-rock-icon-who-opened-doors-for-him-while-simultaneously-keeping-him-from-being-number-one"
+    },
+    {
+      "claim": "Elvis died August 16, 1977; his body lay at Graceland for a private viewing",
+      "url": "https://www.biography.com/musicians/a63372447/how-did-elvis-presley-die/"
+    },
+    {
+      "claim": "Brown asked Klein to attend the private viewing at Graceland, sat motionless in a corner of the living room for a long while, then joined the other mourners (Klein's account)",
+      "url": "https://www.elvis.com.au/presley/james-brown-and-elvis-presley.shtml"
+    },
+    {
+      "claim": "Brown wrote: 'I wasn't just a fan, I was his brother'",
+      "url": "https://faroutmagazine.co.uk/artist-james-brown-called-musical-brother/"
+    }
+  ]
+}
