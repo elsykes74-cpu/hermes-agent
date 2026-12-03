@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-03",
+  "topic": "How Elvis responded to his harshest critics — the ones who said he would destroy America",
+  "grade": "A+",
+  "word_count": 148,
+  "script": "In the summer of 1956, some of America's leading newspapers turned on a twenty-one-year-old singer from Memphis. On June fifth, Elvis Presley sang \"Hound Dog\" on The Milton Berle Show. Then the critics struck. The New York Times wrote that he had no discernible singing ability. The Daily News called his act animalism fit for dives and bordellos. A Catholic weekly printed a warning: Beware of Elvis Presley. Less than a month later, on July first, he stood on Steve Allen's stage in a tuxedo. He sang \"Hound Dog\" to a basset hound in a top hat. That same night, on Hy Gardner's television program, he was asked about the critics. Those people, he said, have a job to do. Had he learned anything from them? No. He told Gardner he didn't feel he was doing anything wrong. He was twenty-one years old. And the music went on.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "In the summer of 1956, some of America's leading newspapers turned on a twenty-one-year-old singer from Memphis.",
+      "visual_direction": "A Memphis street at dusk in 1956, empty sidewalk under a single streetlamp, newspaper pages lifting in the wind, high-contrast black and white documentary photograph."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "On June fifth, Elvis Presley sang \"Hound Dog\" on The Milton Berle Show. Then the critics struck.",
+      "visual_direction": "A 1956 New York television studio seen from the back row, boom microphones and bulky cameras silhouetted against hot stage lights, black and white documentary photograph."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "The New York Times wrote that he had no discernible singing ability. The Daily News called his act animalism fit for dives and bordellos.",
+      "visual_direction": "A cluttered 1950s newsroom at night, typewriters under hanging lamps, a fresh newspaper stack on a press bench, harsh shadows, black and white documentary photograph."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "A Catholic weekly printed a warning: Beware of Elvis Presley. Less than a month later, on July first, he stood on Steve Allen's stage in a tuxedo.",
+      "visual_direction": "A rack of pressed tuxedo jackets in a narrow 1956 Manhattan theater dressing room, a bare bulb overhead, quiet and tense, black and white documentary photograph."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "He sang \"Hound Dog\" to a basset hound in a top hat. That same night, on Hy Gardner's television program, he was asked about the critics.",
+      "visual_direction": "An empty wooden pedestal with a small top hat resting on it beneath a spotlight on a 1950s stage, curtains drawn behind, black and white documentary photograph."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "Those people, he said, have a job to do. Had he learned anything from them? No.",
+      "visual_direction": "A 1950s rotary telephone on a hotel side table beside a split-screen studio monitor glowing in a dark room, black and white documentary photograph."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "He told Gardner he didn't feel he was doing anything wrong. He was twenty-one years old. And the music went on.",
+      "visual_direction": "A lone microphone on a stand at the edge of an empty 1956 stage, footlights fading into darkness, solemn and still, black and white documentary photograph."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Elvis born January 8, 1935 (age 21 in summer 1956); family moved to Memphis in 1948",
+      "url": "https://www.graceland.com/biography"
+    },
+    {
+      "claim": "June 5, 1956: Elvis sang 'Hound Dog' on The Milton Berle Show",
+      "url": "https://www.history.com/this-day-in-history/elvis-rocks-the-milton-berle-show"
+    },
+    {
+      "claim": "Jack Gould, New York Times: 'Mr. Presley has no discernible singing ability'",
+      "url": "https://www.history.com/this-day-in-history/elvis-rocks-the-milton-berle-show"
+    },
+    {
+      "claim": "Ben Gross, New York Daily News: 'tinged with the kind of animalism that should be confined to dives and bordellos'",
+      "url": "https://www.history.com/this-day-in-history/elvis-rocks-the-milton-berle-show"
+    },
+    {
+      "claim": "Catholic weekly America headline: 'Beware of Elvis Presley'",
+      "url": "https://www.history.com/this-day-in-history/elvis-rocks-the-milton-berle-show"
+    },
+    {
+      "claim": "July 1, 1956 Steve Allen Show: Elvis in a tuxedo sang 'Hound Dog' to a basset hound",
+      "url": "https://www.rollingstone.com/music/music-news/elvis-presley-on-tv-10-unforgettable-broadcasts-225225/2/"
+    },
+    {
+      "claim": "The basset hound wore a top hat",
+      "url": "https://www.elvis.com.au/presley/elvis-presley-hudson-theater-steve-allen-show-july-1-1956.shtml"
+    },
+    {
+      "claim": "Same night (July 1, 1956) Elvis appeared on Hy Gardner's live TV interview program and was asked about critics",
+      "url": "https://elvispresleymusic.com.au/pictures/1956-july-1.html"
+    },
+    {
+      "claim": "Elvis to Gardner: 'Those people have a job to do and they do it'; asked if he learned anything from criticism: 'No, I haven't. I don't feel that I'm doing anything wrong.' (paraphrased in script)",
+      "url": "https://loudwire.com/surreal-rock-star-interviews-1950s/"
+    }
+  ]
+}
