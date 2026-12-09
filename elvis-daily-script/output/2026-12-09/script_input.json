@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-09",
+  "topic": "The Ed Sullivan Show, September 9, 1956 — the night 60 million Americans stopped breathing",
+  "grade": "A+",
+  "script": "Sixty million Americans tuned in to watch a twenty-one-year-old sing, and Ed Sullivan was not even in the building. September 9, 1956. Sullivan was at home, recovering from a serious car accident. Actor Charles Laughton stood in for him in New York. Elvis was nearly three thousand miles away. Los Angeles. In the middle of filming his first movie. So CBS brought the show to him, broadcasting from its Television City studio. He opened with Don't Be Cruel. Then came a ballad the country had not yet heard: Love Me Tender. Later, Ready Teddy. Then Hound Dog. Sullivan had not been easily convinced. Now he had agreed to pay fifty thousand dollars for three appearances, an extraordinary sum for television. Roughly eighty-two percent of everyone watching television that night was watching him. One young man. One studio. A nation, watching together.",
+  "word_count": 141,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "Sixty million Americans tuned in to watch a twenty-one-year-old sing, and Ed Sullivan was not even in the building.",
+      "visual_direction": "A darkened 1956 American living room lit only by the gray glow of a console television, empty armchairs angled toward the screen, black and white documentary photograph."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 18,
+      "duration": 10,
+      "narration": "September 9, 1956. Sullivan was at home, recovering from a serious car accident. Actor Charles Laughton stood in for him in New York.",
+      "visual_direction": "A quiet suburban Connecticut house at dusk in 1956, a single lamp in an upstairs window, a folded newspaper on the porch, black and white documentary photograph."
+    },
+    {
+      "scene": 3,
+      "start": 18,
+      "end": 25,
+      "duration": 7,
+      "narration": "Elvis was nearly three thousand miles away. Los Angeles. In the middle of filming his first movie.",
+      "visual_direction": "A Hollywood film soundstage in 1956 between takes, idle klieg lights and a wooden director's chair under rafters, black and white documentary photograph."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 33,
+      "duration": 8,
+      "narration": "So CBS brought the show to him, broadcasting from its Television City studio. He opened with Don't Be Cruel.",
+      "visual_direction": "The modernist facade of CBS Television City in Los Angeles at night, 1956, lit signage and parked sedans, black and white documentary photograph."
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 39,
+      "duration": 6,
+      "narration": "Then came a ballad the country had not yet heard: Love Me Tender.",
+      "visual_direction": "A lone vintage microphone on a stand under a single soft spotlight on an empty television stage, 1956, black and white documentary photograph."
+    },
+    {
+      "scene": 6,
+      "start": 39,
+      "end": 51,
+      "duration": 12,
+      "narration": "Later, Ready Teddy. Then Hound Dog. Sullivan had not been easily convinced. Now he had agreed to pay fifty thousand dollars for three appearances, an extraordinary sum for television.",
+      "visual_direction": "A 1950s network studio floor seen from behind bulky television cameras, cables snaking across the floor toward a bright stage, black and white documentary photograph."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "Roughly eighty-two percent of everyone watching television that night was watching him. One young man. One studio. A nation, watching together.",
+      "visual_direction": "A 1956 small-town street at night, rows of houses each with a flickering television glow in the window, black and white documentary photograph."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "About 60 million viewers watched Elvis's first Ed Sullivan Show appearance",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "Elvis was 21 at the time",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "Broadcast date: September 9, 1956",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "Sullivan was at home recovering from a serious car accident",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "Actor Charles Laughton filled in as host in New York",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "Elvis was nearly 3,000 miles away in Los Angeles, mid-filming",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "The film was his first movie (Love Me Tender)",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "Elvis's segment was broadcast from CBS Television City in Los Angeles",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "Song order: Don't Be Cruel (opener), Love Me Tender (not yet released), later Ready Teddy and Hound Dog (closer)",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "Sullivan was not immediately convinced to book Elvis",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "$50,000 total for three appearances, an extraordinary sum for television at the time",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "Approximately 82 percent of the television viewing audience (82.6% per History.com)",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "Corroboration: Presley and Sullivan were both absent from the New York studio",
+      "url": "https://www.tvinsider.com/1285956/elvis-presley-performed-ed-sullivan-show-first-time/"
+    }
+  ]
+}
