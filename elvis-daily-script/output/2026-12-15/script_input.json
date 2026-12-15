@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-15",
+  "topic": "The moment Elvis realized his career was in danger — and what he did about it",
+  "grade": "A+",
+  "script": "In March 1961, Elvis Presley stepped off a stage at Pearl Harbor. He would not give another concert for seven years. Hollywood filled the silence. Film after film. Soundtrack after soundtrack. By 1968, his career had slipped into a slump. Then came an offer from NBC. A television special, sponsored by Singer, directed by Steve Binder. In late June, inside a Burbank studio, Elvis took a small stage dressed head to toe in black leather. A small band beside him. A live audience pressed close around him. For the first time in seven years, he performed for a crowd. On December third, 1968, America tuned in. The special topped the Nielsen ratings for its week. And at its close, in a white suit, he sang a plea for peace and equality. A song whose title asked only for a chance. If I Can Dream.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "In March 1961, Elvis Presley stepped off a stage at Pearl Harbor. He would not give another concert for seven years.",
+      "visual_direction": "An empty military arena at Pearl Harbor after a 1961 concert, folding chairs scattered under bare overhead lights, harbor night visible through open doors, black and white documentary photograph."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "Hollywood filled the silence. Film after film. Soundtrack after soundtrack.",
+      "visual_direction": "A 1960s Hollywood soundstage seen from the rafters, tropical set pieces and idle movie cameras under hard studio lamps, a mood of glossy repetition, black and white documentary photograph."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "By 1968, his career had slipped into a slump. Then came an offer from NBC.",
+      "visual_direction": "A Burbank studio lot at dusk in 1968, an NBC office window lit amid long shadows across an empty parking lot, black and white documentary photograph."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "A television special, sponsored by Singer, directed by Steve Binder. In late June, inside a Burbank studio,",
+      "visual_direction": "Close detail of a 1968 television control room, rows of monitors and a director's script on the console under dim work lights, black and white documentary photograph."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "Elvis took a small stage dressed head to toe in black leather. A small band beside him. A live audience pressed close around him.",
+      "visual_direction": "A small square stage ringed by audience seats in a 1968 TV studio, a black leather jacket draped over a stool beside an acoustic guitar, single spotlight, black and white documentary photograph."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "For the first time in seven years, he performed for a crowd. On December third, 1968, America tuned in. The special topped the Nielsen ratings for its week.",
+      "visual_direction": "A 1968 American living room at night, a console television glowing in the dark as the only light source, an empty armchair facing it, black and white documentary photograph."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "And at its close, in a white suit, he sang a plea for peace and equality. A song whose title asked only for a chance. If I Can Dream.",
+      "visual_direction": "A vast dark studio stage in 1968 with towering illuminated letters spelling ELVIS behind an empty microphone stand, a solemn hopeful glow, black and white documentary photograph."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Elvis performed at Bloch Arena, Pearl Harbor, on March 25, 1961 (USS Arizona Memorial benefit)",
+      "url": "https://news.usni.org/2016/12/07/elvis-helped-save-uss-arizona-memorial"
+    },
+    {
+      "claim": "The 1961 Pearl Harbor benefit was his last concert until the June 1968 NBC tapings (~7 years)",
+      "url": "https://imagesofoldhawaii.com/biggest-single-gate-in-the-history-of-show-business-in-hawaii/"
+    },
+    {
+      "claim": "After 1961 he shifted his career from music to movies; by the late 1960s his career was in a slump",
+      "url": "https://www.thecurrent.org/feature/2018/12/03/fifty-years-ago-nbc-and-singer-helped-elvis-presley-mend-his-career"
+    },
+    {
+      "claim": "NBC special sponsored by Singer ('Singer Presents... Elvis'), directed/produced by Steve Binder",
+      "url": "https://www.biography.com/musicians/a44787683/elvis-1968-comeback-special-steve-binder"
+    },
+    {
+      "claim": "Taped in late June 1968 at NBC's Burbank studios; black leather sit-down shows with small band and live audience (June 27 and 29)",
+      "url": "https://www.elvis.com.au/presley/elvis-presleys-legendary-1968-comeback-special.shtml"
+    },
+    {
+      "claim": "Special aired on NBC December 3, 1968",
+      "url": "https://www.rollingstone.com/music/music-news/revisiting-elvis-presleys-68-comeback-special-with-its-director-706220/"
+    },
+    {
+      "claim": "Special topped the Nielsen ratings for the week it aired",
+      "url": "https://en.wikipedia.org/wiki/%2768_Comeback_Special"
+    },
+    {
+      "claim": "Closing song 'If I Can Dream', a plea for peace and equality, performed in a white suit",
+      "url": "https://www.elvis.com.au/presley/singer-presents-elvis.shtml"
+    }
+  ]
+}
