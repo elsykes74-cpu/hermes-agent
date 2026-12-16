@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-16",
+  "topic": "Elvis and Priscilla — the real story behind the marriage and the divorce",
+  "grade": "A+",
+  "script": "She was fourteen when she met him. He was twenty-four, an American soldier, and already a rock and roll star. It was 1959, at a gathering in his home in Bad Nauheim, West Germany. Nearly eight years later, on May first, 1967, they married in a private suite at the Aladdin Hotel in Las Vegas. The ceremony lasted eight minutes, before only fourteen guests. Nine months later, to the day, their daughter Lisa Marie was born in Memphis. By early 1972, they had separated. On October ninth, 1973, in a courthouse in Santa Monica, California, the divorce became final. Six years of marriage, ended. And then the cameras caught something else. Elvis and Priscilla, walking out together. Hand in hand. No longer husband and wife. Still bound by a little girl named Lisa Marie.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "She was fourteen when she met him. He was twenty-four, an American soldier, and already a rock and roll star.",
+      "visual_direction": "A 1959 West German street at dusk, a lone U.S. Army jeep parked under a gas lamp, grainy black and white documentary photograph, hushed and expectant."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "It was 1959, at a gathering in his home in Bad Nauheim, West Germany.",
+      "visual_direction": "The exterior of a modest three-story house in Bad Nauheim at night, warm windows glowing through autumn trees, black and white, intimate and secretive."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "Nearly eight years later, on May first, 1967, they married in a private suite at the Aladdin Hotel in Las Vegas.",
+      "visual_direction": "The neon marquee of a 1960s Las Vegas hotel at morning light, empty sidewalk below, black and white documentary photograph, quietly momentous."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "The ceremony lasted eight minutes, before only fourteen guests.",
+      "visual_direction": "A close detail of a wedding cake and champagne glasses on a hotel suite table, 1967, soft window light, black and white, still and fleeting."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "Nine months later, to the day, their daughter Lisa Marie was born in Memphis. By early 1972, they had separated.",
+      "visual_direction": "A hospital corridor in 1968 Memphis, long fluorescent shadows, then an empty mansion staircase in dim light, black and white, tender turning to lonely."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "On October ninth, 1973, in a courthouse in Santa Monica, California, the divorce became final. Six years of marriage, ended.",
+      "visual_direction": "Stone steps of a 1970s California courthouse under flat overcast sky, a folded legal document on a bench, black and white documentary photograph, solemn."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "And then the cameras caught something else. Elvis and Priscilla, walking out together. Hand in hand. No longer husband and wife. Still bound by a little girl named Lisa Marie.",
+      "visual_direction": "Two figures seen only from behind, hands clasped, walking down courthouse steps into bright 1973 sunlight, black and white, grainy and bittersweet."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Priscilla was 14 and Elvis 24 when they met in 1959 at his home in Bad Nauheim, West Germany, during his Army service",
+      "url": "https://www.biography.com/musicians/a69889043/elvis-priscilla-presley-relationship-marriage-and-divorce"
+    },
+    {
+      "claim": "Met at a party at Elvis's home in Bad Nauheim, 1959",
+      "url": "https://en.wikipedia.org/wiki/Priscilla_Presley"
+    },
+    {
+      "claim": "Married May 1, 1967, at the Aladdin Hotel, Las Vegas",
+      "url": "https://www.history.com/this-day-in-history/may-1/elvis-presley-marries-priscilla-beaulieu"
+    },
+    {
+      "claim": "Ceremony lasted eight minutes in Aladdin owner Milton Prell's private suite before 14 guests",
+      "url": "https://lasvegassun.com/news/1967/may/02/presley-brunette-beauty-surprise-vegas-wedding/"
+    },
+    {
+      "claim": "Lisa Marie born February 1, 1968, in Memphis, nine months to the day after the wedding",
+      "url": "https://en.wikipedia.org/wiki/Lisa_Marie_Presley"
+    },
+    {
+      "claim": "Couple separated in early (February) 1972",
+      "url": "https://www.aol.com/lifestyle/elvis-priscilla-presley-full-relationship-165500387.html"
+    },
+    {
+      "claim": "Divorce finalized October 9, 1973, at Los Angeles County Superior Court in Santa Monica, after six years of marriage",
+      "url": "https://www.thevintagenews.com/2025/10/07/october-9-1973"
+    },
+    {
+      "claim": "Photographed leaving the courthouse hand in hand after the divorce hearing",
+      "url": "https://www.aol.com/articles/elvis-priscilla-presley-were-smiling-122434600.html"
+    },
+    {
+      "claim": "Joint custody of Lisa Marie under the settlement",
+      "url": "https://www.biography.com/news/elvis-priscilla-presley-relationship-marriage-divorce"
+    }
+  ]
+}
