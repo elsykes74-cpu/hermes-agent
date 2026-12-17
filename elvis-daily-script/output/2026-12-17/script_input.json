@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-17",
+  "topic": "What Colonel Tom Parker never told Elvis — the secret that controlled his entire career",
+  "grade": "A+",
+  "script": "The man who controlled Elvis Presley's career was not who he claimed to be. He said he was born in West Virginia. He was not. He was born Andreas Cornelis van Kuijk, on June 26, 1909, in Breda, in the Netherlands. In May 1929, nearly twenty years old, he slipped into America without legal papers. He joined the United States Army under a new name. Tom Parker. He never became an American citizen. He never held an American passport. Biographers have long suggested this may explain one of music's quiet mysteries. Apart from a few concerts in Canada in 1957, Elvis never performed outside the United States. Offers arrived from Saudi Arabia to South America. Parker turned them down. In 1960, family in the Netherlands recognized his face in a photograph beside Elvis. And for the fans waiting across the oceans, the King never came.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "The man who controlled Elvis Presley's career was not who he claimed to be.",
+      "visual_direction": "A smoke-filled 1950s concert promoter's office at night, a single desk lamp throwing long shadows across contracts and an empty chair, tense and secretive."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "He said he was born in West Virginia. He was not. He was born Andreas Cornelis van Kuijk, on June 26, 1909, in Breda, in the Netherlands.",
+      "visual_direction": "Narrow cobblestone street in early-1900s Breda, canal houses under flat overcast light, a church spire rising through morning mist."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "In May 1929, nearly twenty years old, he slipped into America without legal papers.",
+      "visual_direction": "A rusting freighter's deck at dusk in 1929, coiled ropes and cargo crates silhouetted against a faint American shoreline, quiet and furtive."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "He joined the United States Army under a new name. Tom Parker.",
+      "visual_direction": "Rows of empty Army barracks bunks in early-1930s Hawaii, tropical sunlight slanting through screened windows, crisp and austere."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "He never became an American citizen. He never held an American passport. Biographers have long suggested this may explain one of music's quiet mysteries.",
+      "visual_direction": "A blank passport application and a fountain pen resting on a government counter, 1950s, harsh overhead light, an atmosphere of something withheld."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "Apart from a few concerts in Canada in 1957, Elvis never performed outside the United States. Offers arrived from Saudi Arabia to South America. Parker turned them down.",
+      "visual_direction": "A cluttered desk stacked with unopened international telegrams and airmail envelopes, late 1960s, a single window of grey afternoon light, stillness and refusal."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "In 1960, family in the Netherlands recognized his face in a photograph beside Elvis. And for the fans waiting across the oceans, the King never came.",
+      "visual_direction": "An empty European concert hall at twilight, rows of vacant seats facing a dark, bare stage, dust drifting through a single beam of light, mournful and still."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Parker publicly claimed to have been born in (Huntington,) West Virginia",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+    },
+    {
+      "claim": "Born Andreas Cornelis van Kuijk on June 26, 1909, in Breda, Netherlands",
+      "url": "https://www.biography.com/business-figure/colonel-tom-parker"
+    },
+    {
+      "claim": "Returned to and stayed in the U.S. in May 1929, aged nearly 20, entering illegally",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+    },
+    {
+      "claim": "Illegal immigrant to the United States from the Netherlands",
+      "url": "https://www.biography.com/business-figure/colonel-tom-parker"
+    },
+    {
+      "claim": "Enlisted in the U.S. Army under the name Tom Parker",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+    },
+    {
+      "claim": "Never became a naturalized U.S. citizen and lacked a passport; suggested as reason Presley did not tour internationally",
+      "url": "https://www.biography.com/business-figure/colonel-tom-parker"
+    },
+    {
+      "claim": "Except for a few concerts in Canada in 1957, Presley never performed outside the United States",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+    },
+    {
+      "claim": "Parker turned down large overseas offers including from Saudi Arabia and South American promoters",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+    },
+    {
+      "claim": "In 1960 family in the Netherlands recognized him in photographs with Presley",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+    },
+    {
+      "claim": "Family members in the Netherlands identified him from a news photo with Presley",
+      "url": "https://www.biography.com/business-figure/colonel-tom-parker"
+    }
+  ]
+}
