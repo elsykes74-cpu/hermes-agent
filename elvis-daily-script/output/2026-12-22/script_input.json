@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-22",
+  "topic": "The gospel album Elvis insisted on making when no one thought it would sell",
+  "grade": "A+",
+  "script": "When Elvis Presley finally recorded a full gospel album, his mother had been dead for two years. Gladys once told a reporter how, as a little boy in church, he would slide off her lap and run down the aisle. He tried to sing with the choir. Too little to know the words, she said. But he could carry the tune. She died in August 1958, at forty-six. Her favorite gospel group, the Blackwood Brothers, sang at her funeral. Gordon Stoker of the Jordanaires said a gospel album took a little negotiating with the label. But on October 30, 1960, in Nashville's RCA Studio B, Elvis sang through the night. Many of the songs came from the quartets his family loved. The album was called His Hand in Mine. It went gold, then platinum. And why record gospel at all? Stoker's answer was simple. His mother loved those songs.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "When Elvis Presley finally recorded a full gospel album, his mother had been dead for two years.",
+      "visual_direction": "An empty wooden rocking chair beside a radio in a dim 1950s Memphis parlor, late light falling through lace curtains, still and mournful, black and white documentary photograph."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "Gladys once told a reporter how, as a little boy in church, he would slide off her lap and run down the aisle.",
+      "visual_direction": "The narrow aisle of a small wooden church in 1930s Tupelo, Mississippi, seen from a child's height, morning sun striping the plank floor, black and white documentary photograph."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "He tried to sing with the choir. Too little to know the words, she said. But he could carry the tune.",
+      "visual_direction": "Worn hymnals resting on an empty choir rail in the same 1930s Tupelo church, dust drifting in a shaft of window light, tender and hushed, black and white documentary photograph."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 33,
+      "duration": 8,
+      "narration": "She died in August 1958, at forty-six. Her favorite gospel group, the Blackwood Brothers, sang at her funeral.",
+      "visual_direction": "White funeral flowers banked in a shadowed Memphis chapel in August 1958, one lamp burning over empty chairs, heavy summer stillness, black and white documentary photograph."
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 45,
+      "duration": 12,
+      "narration": "Gordon Stoker of the Jordanaires said a gospel album took a little negotiating with the label. But on October 30, 1960, in Nashville's RCA Studio B, Elvis sang through the night.",
+      "visual_direction": "A lone ribbon microphone and music stands inside RCA Studio B, Nashville, October 1960, a single overhead lamp cutting deep after-midnight shadows, black and white documentary photograph."
+    },
+    {
+      "scene": 6,
+      "start": 45,
+      "end": 53,
+      "duration": 8,
+      "narration": "Many of the songs came from the quartets his family loved. The album was called His Hand in Mine. It went gold, then platinum.",
+      "visual_direction": "A long-playing record turning on a 1960 console phonograph in a darkened living room, lamplight sliding across the grooves, warm and solitary, black and white documentary photograph."
+    },
+    {
+      "scene": 7,
+      "start": 53,
+      "end": 60,
+      "duration": 7,
+      "narration": "And why record gospel at all? Stoker's answer was simple. His mother loved those songs.",
+      "visual_direction": "An empty front pew in a small Southern church at dusk, a folded pair of women's gloves left on the wood, last light fading, black and white documentary photograph."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "His Hand in Mine (1960) was the first of Elvis's three gospel albums; the 1957 gospel release was a four-song EP",
+      "url": "https://en.wikipedia.org/wiki/His_Hand_in_Mine"
+    },
+    {
+      "claim": "Gladys Presley died August 14, 1958, aged 46, so two years and two months before the session",
+      "url": "https://bestclassicbands.com/gladys-presley-death-8-14-15/"
+    },
+    {
+      "claim": "Gladys Presley's age at death, second source",
+      "url": "https://allthatsinteresting.com/gladys-presley"
+    },
+    {
+      "claim": "Gladys told a reporter that Elvis would slide off her lap, run down the church aisle and try to sing with the choir; too little to know the words, but he could carry the tune",
+      "url": "https://www.elvis.com.au/presley/i-believe-the-gospel-music-of-elvis-presley.shtml"
+    },
+    {
+      "claim": "The Blackwood Brothers were Gladys's favorite religious singers",
+      "url": "https://www.elvis.com.au/presley/i-believe-the-gospel-music-of-elvis-presley.shtml"
+    },
+    {
+      "claim": "The Blackwood Brothers' James Blackwood sang at Gladys's funeral, per his son Billy Blackwood",
+      "url": "https://www.etonline.com/how-elvis-presley-inspired-the-blackwood-brothers-songs-at-lisa-maries-memorial-service-exclusive"
+    },
+    {
+      "claim": "The Blackwood Brothers sang at Gladys's funeral, second source",
+      "url": "https://www.elvisinfonet.com/blackwoods.html"
+    },
+    {
+      "claim": "Gordon Stoker: 'It took a little negotiating with the label, but Elvis was eventually allowed to record a gospel album'",
+      "url": "https://www.elvis.com.au/presley/i-believe-the-gospel-music-of-elvis-presley.shtml"
+    },
+    {
+      "claim": "All-night session beginning October 30, 1960",
+      "url": "https://www.elvis.com.au/presley/i-believe-the-gospel-music-of-elvis-presley.shtml"
+    },
+    {
+      "claim": "Recorded October 30-31, 1960 at RCA Studio B, Nashville, in one fourteen-hour session",
+      "url": "https://en.wikipedia.org/wiki/His_Hand_in_Mine"
+    },
+    {
+      "claim": "Repertoire drawn largely from the catalogs of the Presley family's favorites, the Blackwood Brothers and the Statesmen Quartet",
+      "url": "https://www.elvis.com.au/presley/i-believe-the-gospel-music-of-elvis-presley.shtml"
+    },
+    {
+      "claim": "RIAA Gold April 9, 1969; Platinum March 27, 1992",
+      "url": "https://en.wikipedia.org/wiki/His_Hand_in_Mine"
+    },
+    {
+      "claim": "Gordon Stoker: 'The reason Elvis recorded gospel songs was because his mother loved them'",
+      "url": "https://www.elvis.com.au/presley/i-believe-the-gospel-music-of-elvis-presley.shtml"
+    }
+  ]
+}
