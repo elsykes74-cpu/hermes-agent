@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-23",
+  "topic": "Elvis's last Christmas at Graceland — December 1976",
+  "grade": "A+",
+  "word_count": 149,
+  "script": "On his last Christmas, Elvis Presley gave his daughter a gift with a key. She nearly wore her name off it. It was December 1976. Lisa Marie was eight years old. The gift was a baby blue Harley-Davidson golf cart, her name across the side. She drove it all around the Graceland estate. She would later call that key her key to terror, freedom, and mayhem. But it also brought back something quieter. Riding around the neighborhood, alone with her father. Just the two of them. That New Year's Eve, sixteen thousand people packed an arena in Pittsburgh to see him. He had less than eight months to live. He died in August 1977. Lisa Marie was nine. In 2012, she saw the key again, on display at Graceland. She hadn't seen it in thirty-five years. \"That key was my life,\" she said. \"It was never far from me.\"",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "On his last Christmas, Elvis Presley gave his daughter a gift with a key. She nearly wore her name off it.",
+      "visual_direction": "A small worn metal key on a jumbo keychain resting on dark velvet, late-1970s Memphis, a single hard window light raking across it, hushed and intimate, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "It was December 1976. Lisa Marie was eight years old. The gift was a baby blue Harley-Davidson golf cart, her name across the side.",
+      "visual_direction": "A small golf cart parked on the frost-pale drive of a columned Memphis mansion, December 1976, soft overcast morning light, quiet anticipation, black and white documentary photograph, no people."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "She drove it all around the Graceland estate. She would later call that key her key to terror, freedom, and mayhem.",
+      "visual_direction": "Low angle on golf cart tires cutting curved tracks through a wide estate lawn beneath bare oaks, winter 1976, bright low sun and long shadows, reckless joy, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "But it also brought back something quieter. Riding around the neighborhood, alone with her father. Just the two of them.",
+      "visual_direction": "A golf cart seen from far behind with one adult and one child in silhouette on a quiet residential Memphis street, 1970s, dusk with a lone streetlamp, tender and still, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "That New Year's Eve, sixteen thousand people packed an arena in Pittsburgh to see him. He had less than eight months to live.",
+      "visual_direction": "A vast domed arena seen from the highest seats, Pittsburgh, New Year's Eve 1976, one spotlight cutting through haze over a dark sea of distant heads, electric and foreboding, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "He died in August 1977. Lisa Marie was nine. In 2012, she saw the key again, on display at Graceland.",
+      "visual_direction": "A museum display case glowing in an otherwise dark room at Graceland, 2012, one key under a narrow pin light, reverent silence, black and white documentary photograph, no people."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "She hadn't seen it in thirty-five years. \"That key was my life,\" she said. \"It was never far from me.\"",
+      "visual_direction": "Extreme close-up of a worn key, its engraved lettering almost gone, glass reflections fading to black around it, 2012, soft directional light, aching and still, black and white documentary photograph, no people."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Elvis gave Lisa Marie the baby blue golf cart in December 1976",
+      "url": "https://www.graceland.com/blog/posts/elvis-week-blog-8-graceland-museum-magic-and-five-food-finds"
+    },
+    {
+      "claim": "It was a Christmas 1976 gift, a Harley-Davidson, with her name across the side; she was eight",
+      "url": "https://www.cheatsheet.com/news/christmas-graceland-shocking-final-present-elvis-presley-gave-lisa-marie.html/"
+    },
+    {
+      "claim": "Christmas 1976 was Elvis's last",
+      "url": "https://www.cheatsheet.com/news/elvis-presley-how-many-christmases-did-he-celebrate-graceland.html"
+    },
+    {
+      "claim": "The key was worn out and her name on it barely legible (Lisa Marie's own words)",
+      "url": "https://www.cheatsheet.com/news/christmas-graceland-shocking-final-present-elvis-presley-gave-lisa-marie.html/"
+    },
+    {
+      "claim": "Her name printed on the key was hardly noticeable from use",
+      "url": "https://countrymusicfamily.com/lisa-marie-presley-talks-about-her-childhood-belongings-at-graceland/"
+    },
+    {
+      "claim": "She drove the cart all around the estate; 'my key to terror, freedom, mayhem'",
+      "url": "https://www.etonline.com/watch-lisa-marie-presley-share-childhood-memories-in-2012-graceland-tour-197652"
+    },
+    {
+      "claim": "The key helped her recall being alone with her father, riding around the neighborhood",
+      "url": "https://abc7chicago.com/archive/8526772/"
+    },
+    {
+      "claim": "Dec 31, 1976 concert, Civic Arena, Pittsburgh; 16,000 fans packed the arena; he died about eight months later",
+      "url": "https://www.pittsburghmagazine.com/tbt-watch-the-kings-final-pittsburgh-concert/"
+    },
+    {
+      "claim": "Elvis died Aug 16, 1977 (seven and a half months after Dec 31, 1976); Lisa Marie was nine",
+      "url": "https://www.aol.com/old-lisa-marie-presley-elvis-100414734.html"
+    },
+    {
+      "claim": "The key was displayed in the Graceland exhibit that opened Feb 1, 2012; 'I hadn't seen it in 35 years'",
+      "url": "https://abc7chicago.com/archive/8526772/"
+    },
+    {
+      "claim": "'That key was my life, it was never far from me.'",
+      "url": "https://www.etonline.com/watch-lisa-marie-presley-share-childhood-memories-in-2012-graceland-tour-197652"
+    }
+  ]
+}
