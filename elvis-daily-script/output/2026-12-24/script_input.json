@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-24",
+  "topic": "The moment Elvis realized his career was in danger — and what he did about it",
+  "grade": "A+",
+  "script": "In 1968, Elvis Presley stood on Sunset Boulevard at rush hour, and nobody noticed. That is how Steve Binder remembered it. Binder was directing his new television special. Elvis had asked about his career. “I think it’s in the toilet,” Binder said. The hits had slowed after years of Hollywood films. Elvis had not played a public concert in seven years. That June, in Burbank, a studio audience was waiting. In the makeup room, Elvis told Binder, “I can’t do it.” Binder answered, “Go out there.” He went. Black leather. A guitar. Bandmates from the early days beside him. A live crowd around him. On December third, NBC aired the special. Forty-two percent of the television audience watched. After seeing the show, Binder recalled, Elvis said he would never again record a song he didn’t believe in. The sidewalk hadn’t noticed him. The country did.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "In 1968, Elvis Presley stood on Sunset Boulevard at rush hour, and nobody noticed. That is how Steve Binder remembered it.",
+      "visual_direction": "Sunset Boulevard, Los Angeles, 1968: a lone dark-haired figure seen from behind on the sidewalk in low late-afternoon sun as a stream of cars blurs past, black and white documentary photograph."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "Binder was directing his new television special. Elvis had asked about his career. “I think it’s in the toilet,” Binder said.",
+      "visual_direction": "A Sunset Boulevard production office, 1968: two empty chairs angled across a desk beside an upright piano, hard window light through blinds, tense and still, black and white documentary photograph."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "The hits had slowed after years of Hollywood films. Elvis had not played a public concert in seven years.",
+      "visual_direction": "An empty American concert hall, mid-1960s: a single microphone stand on a bare stage under one work light, rows of vacant seats falling into shadow, black and white documentary photograph."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "That June, in Burbank, a studio audience was waiting. In the makeup room, Elvis told Binder, “I can’t do it.” Binder answered, “Go out there.”",
+      "visual_direction": "An NBC Burbank makeup room, June 1968: glowing mirror bulbs, an empty chair and a door left ajar on a dark corridor, hushed and anxious, black and white documentary photograph."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "He went. Black leather. A guitar. Bandmates from the early days beside him. A live crowd around him.",
+      "visual_direction": "A small square stage in a Burbank television studio, June 1968: a figure in black leather seen from behind with a guitar, ringed by a silhouetted audience under hot overhead lights, black and white documentary photograph."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "On December third, NBC aired the special. Forty-two percent of the television audience watched.",
+      "visual_direction": "An American living room at night, December 1968: a console television throwing pale light across the backs of a family on a sofa, warm and rapt, black and white documentary photograph."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "After seeing the show, Binder recalled, Elvis said he would never again record a song he didn’t believe in. The sidewalk hadn’t noticed him. The country did.",
+      "visual_direction": "Sunset Boulevard at dusk, late 1968: an empty stretch of sidewalk shining under the first streetlights as distant headlights approach, quiet and resolved, black and white documentary photograph."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Elvis and Binder stood on Sunset Boulevard at peak traffic, about 5 pm, in 1968, and nobody paid attention (Binder's recollection)",
+      "url": "https://elvis.com.au/presley/interview-steve-binder.shtml"
+    },
+    {
+      "claim": "Same Sunset Boulevard episode, second Binder interview",
+      "url": "https://ca.news.yahoo.com/elvis-presley-68-comeback-special-director-steve-binder-interview-013939875.html"
+    },
+    {
+      "claim": "Same Sunset Boulevard episode, USA Today interview",
+      "url": "https://ca.news.yahoo.com/reinventing-elvis-reveals-why-presley-124529295.html"
+    },
+    {
+      "claim": "Steve Binder directed the special",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "At their first meeting Elvis asked Binder about his career; Binder: \"I think it's in the toilet\"",
+      "url": "https://www.biography.com/musicians/a44787683/elvis-1968-comeback-special-steve-binder"
+    },
+    {
+      "claim": "Same exchange, told by Binder to The Associated Press",
+      "url": "https://foxnews.com/entertainment/the-true-story-behind-elvis-presleys-1968-comeback-special.amp"
+    },
+    {
+      "claim": "Before the special Elvis was coming off a string of films and a long dry spell on the charts",
+      "url": "https://www.cbsnews.com/news/elvis-1968-comeback-celebrated"
+    },
+    {
+      "claim": "Seven years since Presley last did a live concert; Scotty Moore and D.J. Fontana joined him; black leather; aired Dec. 3, 1968 on NBC (AP via CBS News)",
+      "url": "https://www.cbsnews.com/news/elvis-1968-comeback-celebrated"
+    },
+    {
+      "claim": "The March 25, 1961 Hawaii benefit was his last public performance for seven years",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "Before the improv taping, in the makeup room, Elvis said \"Steve I can't do it\"; Binder said \"Elvis, go out there\" (Binder's recollection)",
+      "url": "https://elvis.com.au/presley/interview-steve-binder.shtml"
+    },
+    {
+      "claim": "Makeup-room refusal just before taping while the audience waited, second account",
+      "url": "https://ca.news.yahoo.com/reinventing-elvis-reveals-why-presley-124529295.html"
+    },
+    {
+      "claim": "Taped at NBC Burbank in June 1968 before a live audience, in black leather, with Scotty Moore and D.J. Fontana",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "Aired December 3, 1968 on NBC; 42 percent of the television audience",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "42 percent audience share, season's top-rated show (public broadcaster WITF)",
+      "url": "https://witf.org/2023/02/21/elvis-presley-68-comeback-special"
+    },
+    {
+      "claim": "After watching the show in a projection room Elvis told Binder he never again wanted to record a song he didn't believe in (Saturday Evening Post interview)",
+      "url": "https://www.saturdayeveningpost.com/2023/09/a-conversation-with-the-guy-who-made-elvis-famous-again/"
+    },
+    {
+      "claim": "After viewing the special Elvis told Binder he was never going to record a song again that he didn't believe in (Binder's recollection)",
+      "url": "https://elvis.com.au/presley/interview-steve-binder.shtml"
+    }
+  ]
+}
