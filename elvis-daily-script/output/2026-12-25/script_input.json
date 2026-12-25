@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-25",
+  "topic": "Elvis and Priscilla — the real story behind the marriage and the divorce",
+  "grade": "A+",
+  "word_count": 139,
+  "script": "Elvis and Priscilla Presley held hands while a judge ended their marriage. It was October 9, 1973, in Santa Monica, California. In his chambers, as his fingers touched hers, she grew alarmed. His hands, she recalled, were “puffy, swollen.” Something was wrong. Six years earlier, in a private Las Vegas suite, they had married in eight minutes. She had been fourteen when they met. As his wife, she said, it was all about him. “I had to find me.” She said she didn’t leave for lack of love. “I just couldn’t live the life.” They walked out hand in hand. Elvis, she wrote, never bothered to pick up his copy of the divorce papers. After his death, she was told Graceland must be sold. She refused. She had left the marriage. She would not let go of the home.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "Elvis and Priscilla Presley held hands while a judge ended their marriage. It was October 9, 1973, in Santa Monica, California.",
+      "visual_direction": "A judge's wood-paneled chambers in Santa Monica, October 1973: two empty chairs drawn close together before a heavy desk, slatted afternoon light, hushed and solemn, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "In his chambers, as his fingers touched hers, she grew alarmed. His hands, she recalled, were “puffy, swollen.” Something was wrong.",
+      "visual_direction": "Extreme close view of two clasped hands resting on the arm of a chair in a dim 1973 judge's chambers, hard side light, tender and uneasy, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "Six years earlier, in a private Las Vegas suite, they had married in eight minutes.",
+      "visual_direction": "A small 1967 Las Vegas hotel suite after a wedding: white flowers and a tiered cake beside a bright curtained window, still and fleeting, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "She had been fourteen when they met. As his wife, she said, it was all about him. “I had to find me.”",
+      "visual_direction": "A lone woman seen from behind at the foot of a mansion staircase in Memphis, late 1960s, one lamp burning in the hallway, quiet and isolated, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "She said she didn’t leave for lack of love. “I just couldn’t live the life.”",
+      "visual_direction": "A single packed suitcase standing by a tall front door in Memphis, early 1972, pale winter light spilling across the floor, resolute and lonely, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "They walked out hand in hand. Elvis, she wrote, never bothered to pick up his copy of the divorce papers.",
+      "visual_direction": "A folded legal document lying unclaimed on a clerk's counter in a 1973 California courthouse, flat overhead light and long shadows, bittersweet, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "After his death, she was told Graceland must be sold. She refused. She had left the marriage. She would not let go of the home.",
+      "visual_direction": "The iron music-note gates of Graceland standing open at dawn, Memphis, early 1980s, mist on the long curving drive, reverent and enduring, black and white documentary photograph, no faces."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Divorce finalized October 9, 1973, Santa Monica; they held hands in the judge's chambers while signing the final decree (Priscilla, Elvis by the Presleys)",
+      "url": "https://www.cheatsheet.com/news/priscilla-presley-realized-a-dark-truth-when-she-held-elvis-presleys-hand-in-divorce-court.html"
+    },
+    {
+      "claim": "They sat before the judge and held hands during the formalities (Priscilla, Elvis and Me)",
+      "url": "https://www.cheatsheet.com/news/priscilla-presley-bewildered-elvis-troubling-appearance-divorce-hearing.html"
+    },
+    {
+      "claim": "As his fingers touched hers she grew alarmed; his hands were 'puffy, swollen'; 'something was wrong' (Priscilla)",
+      "url": "https://www.cheatsheet.com/news/priscilla-presley-realized-a-dark-truth-when-she-held-elvis-presleys-hand-in-divorce-court.html"
+    },
+    {
+      "claim": "Married May 1, 1967 in a private suite at the Aladdin Hotel, Las Vegas; she was 14 when they met in 1959",
+      "url": "https://www.history.com/this-day-in-history/may-1/elvis-presley-marries-priscilla-beaulieu"
+    },
+    {
+      "claim": "The ceremony lasted eight minutes",
+      "url": "https://www.aol.com/news/priscilla-presley-elvis-presleys-relationship-153509479.html"
+    },
+    {
+      "claim": "'It was all about him. I had to find me.'; 'I didn't leave him because I didn't love him; I just couldn't live the life.' (Priscilla, CBS News)",
+      "url": "https://www.cbsnews.com/news/softly-as-i-leave-you-priscilla-presley-writes-about-her-life-after-elvis"
+    },
+    {
+      "claim": "They left court hand in hand on the day the divorce was finalized; separated in 1972",
+      "url": "https://en.wikipedia.org/wiki/Priscilla_Presley"
+    },
+    {
+      "claim": "'Elvis never bothered to pick up his copy of the divorce papers' (Priscilla, Elvis and Me)",
+      "url": "https://www.cheatsheet.com/news/elvis-presley-priscilla-presley-revealed-never-picked-divorce-papers.html"
+    },
+    {
+      "claim": "Priscilla was told Graceland would have to be sold, and refused",
+      "url": "https://www.aol.com/lifestyle/priscilla-presley-remembers-being-told-123000020.html"
+    },
+    {
+      "claim": "Priscilla refused to sell ('That will never happen, ever') and opened Graceland to the public",
+      "url": "https://www.cbsnews.com/news/softly-as-i-leave-you-priscilla-presley-writes-about-her-life-after-elvis"
+    }
+  ]
+}
