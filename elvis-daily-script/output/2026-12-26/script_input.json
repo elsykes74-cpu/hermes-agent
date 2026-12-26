@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-26",
+  "topic": "What Colonel Tom Parker never told Elvis — the secret that controlled his entire career",
+  "grade": "A+",
+  "script": "In 1961, Colonel Tom Parker walked his secret into Elvis Presley's home, and introduced it as his brother. Parker told the world he was born in West Virginia. He was born Andreas van Kuijk, in Breda, in the Netherlands. In May 1929, he vanished without telling his family where he was going. For two years, five dollars came home each month. Then, in 1932, the money stopped. In the spring of 1960, his sister Nel opened a magazine at the hairdresser's, and saw him standing beside Elvis. The Colonel paid for his brother Ad to visit. He refused to be photographed with him. But he took him to meet Elvis, who rose and shook his hand. Elvis's friend Lamar Fike believed Elvis never knew the truth. Others disagree. That photograph found the family in 1960. It came too late for one of them. His mother, Marie, had died in 1958.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 8,
+      "duration": 8,
+      "narration": "In 1961, Colonel Tom Parker walked his secret into Elvis Presley's home, and introduced it as his brother.",
+      "visual_direction": "The doorway of a rented Los Angeles house in 1961, seen from a dim hallway, two long shadows falling across the threshold in hard California light, tense and quiet, black and white documentary photograph style, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 8,
+      "end": 17,
+      "duration": 9,
+      "narration": "Parker told the world he was born in West Virginia. He was born Andreas van Kuijk, in Breda, in the Netherlands.",
+      "visual_direction": "A narrow cobblestone street in early-1900s Breda under flat overcast light, a church tower fading into mist, still and distant, black and white documentary photograph style, no faces."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 25,
+      "duration": 8,
+      "narration": "In May 1929, he vanished without telling his family where he was going. For two years, five dollars came home each month.",
+      "visual_direction": "A worn envelope with an American stamp on a bare wooden kitchen table in Breda, around 1930, pale window light, hopeful and spare, black and white documentary photograph style, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 25,
+      "end": 34,
+      "duration": 9,
+      "narration": "Then, in 1932, the money stopped. In the spring of 1960, his sister Nel opened a magazine at the hairdresser's, and saw him standing beside Elvis.",
+      "visual_direction": "An empty chair beneath a chrome dryer in an Eindhoven hair salon in 1960, a magazine lying open on the seat with its pictures too soft to make out, bright and airless, black and white documentary photograph style, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 34,
+      "end": 42,
+      "duration": 8,
+      "narration": "The Colonel paid for his brother Ad to visit. He refused to be photographed with him.",
+      "visual_direction": "A closed camera resting on the arm of an empty sofa in an American living room in 1961, late afternoon shadow creeping across it, guarded and cold, black and white documentary photograph style, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 42,
+      "end": 51,
+      "duration": 9,
+      "narration": "But he took him to meet Elvis, who rose and shook his hand. Elvis's friend Lamar Fike believed Elvis never knew the truth. Others disagree.",
+      "visual_direction": "Close view of two men's hands clasped in the flicker of a television set in a dark Los Angeles living room, 1961, intimate and unresolved, black and white documentary photograph style, no faces."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "That photograph found the family in 1960. It came too late for one of them. His mother, Marie, had died in 1958.",
+      "visual_direction": "An empty wooden chair beside a lace-curtained window in a modest Dutch home in the late 1950s, grey morning light on the vacant seat, tender and final, black and white documentary photograph style, no faces."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Brother Ad visited in April 1961",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+    },
+    {
+      "claim": "Parker took Ad to Elvis's rented Perugia Way home and introduced him as his brother; Elvis rose and shook his hand (Alanna Nash, The Colonel, excerpt)",
+      "url": "https://www.elvis.com.au/presley/andreas-van-kuijk.shtml"
+    },
+    {
+      "claim": "Parker claimed until 1982 to have been born in West Virginia",
+      "url": "https://mikedashhistory.com/2012/02/25/colonel-parker-murderer/"
+    },
+    {
+      "claim": "Born Andreas Cornelis van Kuijk in Breda, Netherlands",
+      "url": "https://www.biography.com/musicians/elvis-presley-colonel-tom-parker-relationship"
+    },
+    {
+      "claim": "Vanished in May 1929 without telling family or friends where he was heading",
+      "url": "https://mikedashhistory.com/2012/02/25/colonel-parker-murderer/"
+    },
+    {
+      "claim": "Sent home five dollars every month from January 1930 to February 1932 (Dirk Vellenga)",
+      "url": "https://erfgoedbrabantverhalen.nl/verhalen/biografie/colonel-thomas-parker/"
+    },
+    {
+      "claim": "Spring 1960: sister Nel Dankers-van Kuijk saw him beside Elvis in a magazine at her hairdresser's in Eindhoven (Nash excerpt)",
+      "url": "https://www.elvis.com.au/presley/andreas-van-kuijk.shtml"
+    },
+    {
+      "claim": "Same salon recognition, second account",
+      "url": "https://mikedashhistory.com/2012/02/25/colonel-parker-murderer/"
+    },
+    {
+      "claim": "Parker paid for Ad's trip and refused to be photographed with him (Nash excerpt)",
+      "url": "https://www.elvis.com.au/presley/andreas-van-kuijk.shtml"
+    },
+    {
+      "claim": "Lamar Fike believed Elvis did not know (Nash excerpt)",
+      "url": "https://www.elvis.com.au/presley/andreas-van-kuijk.shtml"
+    },
+    {
+      "claim": "Others disagree: Elvis Australia essay calls the idea that Elvis knew nothing of Parker's European roots 'totally absurd'",
+      "url": "https://www.elvis.com.au/presley/a-new-light-on-colonel-tom-parker.shtml"
+    },
+    {
+      "claim": "Mother, Maria Elisabeth (Marie), died in 1958",
+      "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+    },
+    {
+      "claim": "Mother Marie died in 1958, second account",
+      "url": "https://elvisverzamelaars.nl/?page_id=2818"
+    }
+  ]
+}
