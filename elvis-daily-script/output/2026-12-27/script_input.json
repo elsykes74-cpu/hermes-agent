@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-27",
+  "topic": "The Ed Sullivan Show, September 9, 1956 — the night 60 million Americans stopped breathing",
+  "grade": "A+",
+  "script": "Ed Sullivan vowed he would not book Elvis Presley, then paid fifty thousand dollars to get him. \"Not my cup of tea,\" he had said. Then Steve Allen booked Elvis, and Allen's ratings soared. Sullivan signed him for three appearances. But about a month before the first show, Sullivan was seriously injured in a car crash. So on September 9, 1956, the man who had turned Elvis away was recovering at home. Charles Laughton hosted from New York. From a studio in Los Angeles, Elvis called it \"probably the greatest honor\" of his life. He was twenty-one. About sixty million people were watching. And before the night was over, he wished Ed Sullivan a speedy recovery. Four months later, as Elvis's last appearance on the show ended, Sullivan put an arm around him. He told the country this was \"a real decent, fine boy.\"",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 7,
+      "duration": 7,
+      "narration": "Ed Sullivan vowed he would not book Elvis Presley, then paid fifty thousand dollars to get him.",
+      "visual_direction": "An empty 1950s New York theater stage seen from the back row, one hard spotlight on bare boards, tense and expectant; black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 7,
+      "end": 16,
+      "duration": 9,
+      "narration": "\"Not my cup of tea,\" he had said. Then Steve Allen booked Elvis, and Allen's ratings soared. Sullivan signed him for three appearances.",
+      "visual_direction": "A 1956 office desk with a rotary telephone, a fountain pen and an unsigned contract under a single lamp, late-night shadows, uneasy mood; black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 3,
+      "start": 16,
+      "end": 23,
+      "duration": 7,
+      "narration": "But about a month before the first show, Sullivan was seriously injured in a car crash.",
+      "visual_direction": "An empty two-lane Connecticut road in summer 1956, low grey light, dark tire marks curving toward the shoulder, somber stillness; black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 32,
+      "duration": 9,
+      "narration": "So on September 9, 1956, the man who had turned Elvis away was recovering at home. Charles Laughton hosted from New York.",
+      "visual_direction": "A lone stage microphone before a closed curtain in a 1956 New York television theater, cool overhead light, a sense of absence; black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 32,
+      "end": 40,
+      "duration": 8,
+      "narration": "From a studio in Los Angeles, Elvis called it \"probably the greatest honor\" of his life. He was twenty-one.",
+      "visual_direction": "A 1956 Los Angeles television soundstage, a heavy studio camera silhouetted against bright stage light, a guitarist's plaid jacket sleeve at frame edge, hushed mood; black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 40,
+      "end": 48,
+      "duration": 8,
+      "narration": "About sixty million people were watching. And before the night was over, he wished Ed Sullivan a speedy recovery.",
+      "visual_direction": "A dark 1950s American living room, a family seen from behind in the glow of a small television, intimate and still; black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 7,
+      "start": 48,
+      "end": 60,
+      "duration": 12,
+      "narration": "Four months later, as Elvis's last appearance on the show ended, Sullivan put an arm around him. He told the country this was \"a real decent, fine boy.\"",
+      "visual_direction": "Two men in 1957 suits seen from behind on a New York television stage, one arm across the other's shoulders, warm backlight and settling dust; black and white documentary photograph, no faces."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Sullivan vowed not to book Elvis and called him \"not my cup of tea\"; changed his mind after Steve Allen's ratings soared",
+      "url": "https://www.cbsnews.com/news/elvis-golden-anniversary-on-tv"
+    },
+    {
+      "claim": "Sullivan said he would never hire Presley, then reversed and signed him (second source)",
+      "url": "https://www.pbs.org/wgbh/cultureshock/flashpoints/music/elvis_a.html"
+    },
+    {
+      "claim": "$50,000 contract for three appearances",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "Sullivan seriously injured in a car accident in Connecticut about a month before the show",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "Sullivan was at home recovering on September 9, 1956; Charles Laughton introduced Elvis; Elvis was 21",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "Laughton hosted from New York; Elvis performed at CBS Television City in Los Angeles",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "Elvis called the appearance \"probably the greatest honor\" he had ever had in his life",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "\"This is probably the greatest honor that I've ever had in my life\" (second source)",
+      "url": "https://www.ebsco.com/research-starters/history/elvis-presley-appears-ed-sullivan-show"
+    },
+    {
+      "claim": "About 60 million viewers",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "claim": "60 million viewers, over 80 percent of the national TV audience (second source)",
+      "url": "https://www.cbsnews.com/news/elvis-golden-anniversary-on-tv"
+    },
+    {
+      "claim": "After \"Ready Teddy\", Elvis wished Sullivan a speedy recovery on air",
+      "url": "https://www.edsullivan.com/?p=5853"
+    },
+    {
+      "claim": "At the final show Sullivan put his arm around Presley and called him \"a real decent, fine boy\"",
+      "url": "https://www.pbs.org/wgbh/cultureshock/flashpoints/music/elvis_a.html"
+    },
+    {
+      "claim": "Final appearance January 6, 1957, and Sullivan's \"real decent, fine boy\" remark",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    }
+  ]
+}
