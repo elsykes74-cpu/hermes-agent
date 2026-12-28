@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-28",
+  "topic": "The day Elvis met The Beatles — August 27, 1965, Perugia Way, Beverly Hills",
+  "grade": "A+",
+  "script": "The night John Lennon met Elvis Presley, there was something he didn't have the nerve to say. August 27, 1965. A house on Perugia Way, in Bel Air. Around ten o'clock, the Beatles walked in. No photographs. No recordings. That was the rule. Then the room went quiet. Elvis broke the silence. If they were just going to stare at him, he said, he was going to bed. They laughed. By some accounts, guitars came out. Decades later, three of the Beatles couldn't recall playing with him. But Elvis's friend Jerry Schilling remembered the next day. At the Beatles' rented house, Lennon gave him a message. Tell Elvis, he said, that without him, Lennon would have been nothing. He hadn't had the nerve the night before. Schilling carried those words back to Elvis. Elvis didn't answer. But Schilling saw it on his face. A small, proud smile.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 7,
+      "duration": 7,
+      "narration": "The night John Lennon met Elvis Presley, there was something he didn't have the nerve to say.",
+      "visual_direction": "A long, low Bel Air house at night in August 1965, one lit window glowing beyond dark hedges, hushed and expectant, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 7,
+      "end": 17,
+      "duration": 10,
+      "narration": "August 27, 1965. A house on Perugia Way, in Bel Air. Around ten o'clock, the Beatles walked in. No photographs. No recordings. That was the rule.",
+      "visual_direction": "Headlights raking across the closed gates of a hillside Bel Air home in 1965, deep shadow and hard glare, secretive mood, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 27,
+      "duration": 10,
+      "narration": "Then the room went quiet. Elvis broke the silence. If they were just going to stare at him, he said, he was going to bed.",
+      "visual_direction": "A mid-1960s California living room at night, a bass guitar resting against an empty couch in a pool of lamplight, awkward stillness, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 27,
+      "end": 35,
+      "duration": 8,
+      "narration": "They laughed. By some accounts, guitars came out. Decades later, three of the Beatles couldn't recall playing with him.",
+      "visual_direction": "Close detail of electric guitars and a coiled cable beside a glowing jukebox in a 1965 den, warm haze, half-remembered mood, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 35,
+      "end": 43,
+      "duration": 8,
+      "narration": "But Elvis's friend Jerry Schilling remembered the next day. At the Beatles' rented house, Lennon gave him a message.",
+      "visual_direction": "A secluded canyon house above Los Angeles in 1965, bright afternoon sun through trees onto an open front door, quiet and private, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 43,
+      "end": 51,
+      "duration": 8,
+      "narration": "Tell Elvis, he said, that without him, Lennon would have been nothing. He hadn't had the nerve the night before.",
+      "visual_direction": "Two empty patio chairs in dappled Benedict Canyon sunlight, August 1965, long shadows across the flagstones, confessional mood, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 7,
+      "start": 51,
+      "end": 60,
+      "duration": 9,
+      "narration": "Schilling carried those words back to Elvis. Elvis didn't answer. But Schilling saw it on his face. A small, proud smile.",
+      "visual_direction": "A man seen only from behind in silhouette at a sunlit window of a 1965 Bel Air living room, soft late light, tender stillness, black and white documentary photograph, no face visible."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "The Beatles met Elvis on August 27, 1965 at his Bel Air home",
+      "url": "https://www.aol.com/did-elvis-jam-beatles-not-100115520.html"
+    },
+    {
+      "claim": "The home was on Perugia Way; arrival around 10 pm",
+      "url": "https://www.the-paulmccartney-project.com/1965/08/the-beatles-meet-elvis-presley/"
+    },
+    {
+      "claim": "No photographs or recordings were allowed",
+      "url": "https://ultimateclassicrock.com/beatles-meet-elvis-presley/"
+    },
+    {
+      "claim": "Second source: no pictures or recordings",
+      "url": "https://www.elvis.com.au/presley/harmonic-convergence-the-beatles-meet-elvis-presley.shtml"
+    },
+    {
+      "claim": "The room fell quiet and Elvis joked that if they were going to stare at him he was going to bed",
+      "url": "https://www.elvis.com.au/presley/harmonic-convergence-the-beatles-meet-elvis-presley.shtml"
+    },
+    {
+      "claim": "They laughed, which broke the ice; whether a jam took place is disputed; about 30 years later Harrison, McCartney and Starr couldn't recall playing with Elvis",
+      "url": "https://www.aol.com/did-elvis-jam-beatles-not-100115520.html"
+    },
+    {
+      "claim": "Some accounts describe guitars being played",
+      "url": "https://www.the-paulmccartney-project.com/1965/08/the-beatles-meet-elvis-presley/"
+    },
+    {
+      "claim": "The Beatles' Los Angeles house was rented",
+      "url": "https://lithub.com/when-the-beatles-met-their-idol-elvis-presley/"
+    },
+    {
+      "claim": "The day after, at the Beatles' house, Lennon asked Jerry Schilling to tell Elvis he would have been nothing without him, and said he didn't have the nerve the night before",
+      "url": "https://www.aol.com/did-elvis-jam-beatles-not-100115520.html"
+    },
+    {
+      "claim": "Second source for Lennon's message and 'didn't have the nerve'; Elvis said nothing but had a little proud smile",
+      "url": "https://www.elvis.com.au/presley/harmonic-convergence-the-beatles-meet-elvis-presley.shtml"
+    },
+    {
+      "claim": "Independent biography (Ray Connolly, Being John Lennon, excerpt): Lennon told Elvis's friends 'Without Elvis I would have been nothing'",
+      "url": "https://lithub.com/when-the-beatles-met-their-idol-elvis-presley/"
+    }
+  ]
+}
