@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-29",
+  "topic": "The 1968 Comeback Special — how Elvis walked back into the world in a black leather suit",
+  "grade": "A+",
+  "script": "“Over my dead body.” That, director Steve Binder recalled, was Colonel Parker's answer when he asked to film inside Elvis Presley's dressing room. June 1968. NBC, Burbank. Elvis was making a television special, and spending most nights at the studio. When the long days ended, he picked up a guitar. His friends gathered around. They joked. They played. Binder thought it beat anything on the stage. The Colonel refused cameras. Binder kept asking, until he could recreate it out front. A small stage. A live audience. Scotty Moore and D.J. Fontana, from the early years. And Elvis, in black leather. It had been seven years since his last public concert. He sang until the sweat-soaked suit stuck to his skin. After that first session, Elvis called the Colonel to his dressing room. This time, he had something to say. He wanted to go back on the road.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 9,
+      "duration": 9,
+      "narration": "“Over my dead body.” That, director Steve Binder recalled, was Colonel Parker's answer when he asked to film inside Elvis Presley's dressing room.",
+      "visual_direction": "A closed dressing-room door at the end of a dim NBC Burbank corridor in June 1968, a thin line of light beneath it, tense and forbidden, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 9,
+      "end": 16,
+      "duration": 7,
+      "narration": "June 1968. NBC, Burbank. Elvis was making a television special, and spending most nights at the studio.",
+      "visual_direction": "The NBC studio lot in Burbank after dark in June 1968, one lit window in a long wall and a single parked car, quiet and solitary, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 3,
+      "start": 16,
+      "end": 24,
+      "duration": 8,
+      "narration": "When the long days ended, he picked up a guitar. His friends gathered around. They joked. They played.",
+      "visual_direction": "A 1968 dressing room seen in a bulb-lit mirror's glow, hands on an acoustic guitar and blurred figures leaning in close, warm and private, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 24,
+      "end": 33,
+      "duration": 9,
+      "narration": "Binder thought it beat anything on the stage. The Colonel refused cameras. Binder kept asking, until he could recreate it out front.",
+      "visual_direction": "A heavy 1968 television camera standing idle in a dark Burbank studio, its lens pointed at a far-off open doorway, patient and restless, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 41,
+      "duration": 8,
+      "narration": "A small stage. A live audience. Scotty Moore and D.J. Fontana, from the early years. And Elvis, in black leather.",
+      "visual_direction": "A small square stage in Burbank in June 1968, a figure in black leather seen from behind among seated musicians, ringed by a silhouetted crowd under hot white light, electric, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 41,
+      "end": 49,
+      "duration": 8,
+      "narration": "It had been seven years since his last public concert. He sang until the sweat-soaked suit stuck to his skin.",
+      "visual_direction": "Extreme close detail of black leather shoulders gleaming with sweat under studio lights in June 1968, a guitar strap pulled tight, raw and alive, black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 7,
+      "start": 49,
+      "end": 60,
+      "duration": 11,
+      "narration": "After that first session, Elvis called the Colonel to his dressing room. This time, he had something to say. He wanted to go back on the road.",
+      "visual_direction": "The same dressing-room door standing open in June 1968, a guitar resting against an empty chair and bright corridor light spilling across the floor, calm and resolved, black and white documentary photograph, no faces."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Binder asked Parker to let cameras into the dressing room; Parker: \"Over my dead body\" (Binder's recollection, USA TODAY via Yahoo)",
+      "url": "https://ca.news.yahoo.com/reinventing-elvis-reveals-why-presley-124529295.html"
+    },
+    {
+      "claim": "Parker refused cameras and still photography in the dressing room (Binder interview)",
+      "url": "https://elvis.com.au/presley/interview-steve-binder.shtml"
+    },
+    {
+      "claim": "Special filmed June 1968 at NBC Studios, Burbank; Steve Binder directed",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "Elvis spent most nights in his NBC dressing room, joking and playing music",
+      "url": "https://ca.news.yahoo.com/reinventing-elvis-reveals-why-presley-124529295.html"
+    },
+    {
+      "claim": "Elvis had a bed put in his dressing room; after each day's rehearsing or taping he got out his guitar and jammed with whoever was around",
+      "url": "https://www.saturdayeveningpost.com/2023/09/a-conversation-with-the-guy-who-made-elvis-famous-again/"
+    },
+    {
+      "claim": "Binder: \"This is better than anything we're doin out on the stage\"",
+      "url": "https://elvis.com.au/presley/interview-steve-binder.shtml"
+    },
+    {
+      "claim": "Binder pestered Parker until he agreed to an onstage re-creation of the jam session",
+      "url": "https://ca.news.yahoo.com/reinventing-elvis-reveals-why-presley-124529295.html"
+    },
+    {
+      "claim": "Parker finally let Binder recreate the setting onstage; Scotty Moore and D.J. Fontana took part",
+      "url": "https://www.saturdayeveningpost.com/2023/09/a-conversation-with-the-guy-who-made-elvis-famous-again/"
+    },
+    {
+      "claim": "Small stage; Moore and Fontana, Presley's first backup musicians; sit-down sets before an audience",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "Elvis in a black leather suit during the live segments, his first live performances since 1961",
+      "url": "https://en.wikipedia.org/wiki/Elvis_Presley"
+    },
+    {
+      "claim": "March 25, 1961 Hawaii benefit was his last public performance for seven years",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "By the end of the first show the sweat-soaked leather suit was stuck to Presley's skin and had to be carefully removed",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "After the first sit-down session Presley called Parker to his dressing room and told him he wanted to return to touring (Wikipedia, citing Jeansonne, Luhrssen & Sokolovic, 2011, p. 181)",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(1968_TV_program)"
+    },
+    {
+      "claim": "Same dressing-room conversation about returning to touring (Elvis Australia)",
+      "url": "https://www.elvis.com.au/presley/elvis-presleys-legendary-1968-comeback-special.shtml"
+    }
+  ]
+}
