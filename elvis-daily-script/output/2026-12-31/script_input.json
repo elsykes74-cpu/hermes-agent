@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-31",
+  "topic": "The gospel album Elvis insisted on making when no one thought it would sell",
+  "grade": "A+",
+  "script": "Elvis Presley recorded a future number one around dawn. Then it was left off the album. The song began with Texas musician Artie Glenn. Recovering from spinal surgery, he vowed to get closer to God. He went to a small church near his home in Fort Worth, and prayed. Then he wrote “Crying in the Chapel.” His teenage son Darrell recorded it first. Seven years later, in October 1960, Elvis worked through the night in Nashville on a gospel album. Near daybreak, he tried Artie's song. On the first take, the Jordanaires sang the wrong words. Elvis broke out laughing. Two takes later, they had it. But the album came out without it. His recording sat unreleased for more than four years. Then, for Easter 1965, RCA released it. Number three in America. Number one in Britain. One man's prayer, in a small Texas church, had crossed an ocean.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 7,
+      "duration": 7,
+      "narration": "Elvis Presley recorded a future number one around dawn. Then it was left off the album.",
+      "visual_direction": "First grey light touches a lone studio microphone in a darkened Nashville recording room, autumn 1960, still and expectant. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 7,
+      "end": 15,
+      "duration": 8,
+      "narration": "The song began with Texas musician Artie Glenn. Recovering from spinal surgery, he vowed to get closer to God.",
+      "visual_direction": "An iron-framed hospital bed beside a tall window in early-1950s Fort Worth, Texas, pale daylight falling across folded sheets, solitary and hushed. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 3,
+      "start": 15,
+      "end": 26,
+      "duration": 11,
+      "narration": "He went to a small church near his home in Fort Worth, and prayed. Then he wrote “Crying in the Chapel.” His teenage son Darrell recorded it first.",
+      "visual_direction": "A plain wooden Baptist church on a quiet Fort Worth street in the early 1950s, one shaft of sun through the open door onto empty pews, humble and reverent. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 26,
+      "end": 33,
+      "duration": 7,
+      "narration": "Seven years later, in October 1960, Elvis worked through the night in Nashville on a gospel album.",
+      "visual_direction": "The low brick exterior of a Nashville recording studio on an October night in 1960, a single streetlamp and a parked car, deep shadow, watchful. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 41,
+      "duration": 8,
+      "narration": "Near daybreak, he tried Artie's song. On the first take, the Jordanaires sang the wrong words. Elvis broke out laughing.",
+      "visual_direction": "Vocal microphones, scattered lyric sheets and empty coffee cups in a 1960 Nashville studio at the end of an all-night session, soft lamp glow, weary and warm. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 41,
+      "end": 49,
+      "duration": 8,
+      "narration": "Two takes later, they had it. But the album came out without it. His recording sat unreleased for more than four years.",
+      "visual_direction": "A boxed reel of tape on a crowded steel archive shelf in the early 1960s, dust in one thin beam of light, silent and forgotten. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 7,
+      "start": 49,
+      "end": 60,
+      "duration": 11,
+      "narration": "Then, for Easter 1965, RCA released it. Number three in America. Number one in Britain. One man's prayer, in a small Texas church, had crossed an ocean.",
+      "visual_direction": "A 45 rpm single turning on a portable record player beside a rain-streaked window in 1965 Britain, morning light on the spinning grooves, tender and quietly triumphant. Black and white documentary photograph, no faces."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Artie Glenn vowed to get closer to God while recovering from spinal surgery; prayed at a small church near his Fort Worth home; then wrote the song (family account)",
+      "url": "https://www.deseret.com/1998/6/20/19387042/from-fort-worth-church-to-elvis-hit"
+    },
+    {
+      "claim": "Artie's son Darrell Glenn recorded it first, in 1953, aged 17",
+      "url": "https://www.deseret.com/1998/6/20/19387042/from-fort-worth-church-to-elvis-hit"
+    },
+    {
+      "claim": "Elvis's all-night gospel session: 6:30 pm Oct 30 to 8:00 am Oct 31, 1960, Studio B, Nashville",
+      "url": "https://www.keithflynn.uk/world-of-ftd/index-059-hishandinmine.html"
+    },
+    {
+      "claim": "Session dates and place; album His Hand in Mine",
+      "url": "https://en.wikipedia.org/wiki/His_Hand_in_Mine"
+    },
+    {
+      "claim": "Crying in the Chapel recorded around dawn as the session was ending",
+      "url": "https://elvisinfonet.com/ftdreview_hishandinmine.html"
+    },
+    {
+      "claim": "Take 1: the Jordanaires sing the wrong words and Elvis breaks out laughing",
+      "url": "https://elvisinfonet.com/ftdreview_hishandinmine.html"
+    },
+    {
+      "claim": "Take 2 was a false start; take 3 is the master",
+      "url": "https://www.keithflynn.uk/world-of-ftd/index-059-hishandinmine.html"
+    },
+    {
+      "claim": "Left off the original LP",
+      "url": "https://elvisinfonet.com/ftdreview_hishandinmine.html"
+    },
+    {
+      "claim": "Recorded October 31, 1960; first released April 6, 1965 (four years five months later)",
+      "url": "https://en.wikipedia.org/wiki/Crying_in_the_Chapel"
+    },
+    {
+      "claim": "Released as an Easter single in 1965",
+      "url": "https://www.songfacts.com/facts/elvis-presley/crying-in-the-chapel"
+    },
+    {
+      "claim": "Peaked at number three on the Billboard Hot 100",
+      "url": "https://en.wikipedia.org/wiki/Crying_in_the_Chapel"
+    },
+    {
+      "claim": "Number one in the UK, two weeks, June-July 1965",
+      "url": "https://www.officialcharts.com/songs/elvis-presley-crying-in-the-chapel/"
+    }
+  ]
+}
