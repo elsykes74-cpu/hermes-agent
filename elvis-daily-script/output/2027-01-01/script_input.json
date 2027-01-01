@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "topic": "Elvis's handwritten letters — what he wrote when nobody was watching",
+  "grade": "A+",
+  "script": "Elvis Presley put his grief on one sheet of lined paper, and a friend from Memphis kept it for forty-nine years. The envelope was postmarked November 14, 1958. His mother, Gladys, had died three months before, to the day. He was twenty-three, a soldier in Friedberg, Germany. He wrote to a young friend named Frances Forbes. “I don't know what ever made me write a letter,” he told her, “but I guess it's because I am so homesick and lonely.” He could hardly wait to be singing again, he wrote. To be making movies. Above all, to see “the old gang.” And then, his mother. “I am just now realizing that she won't ever be here anymore.” In 2008, the letter sold for more than thirty-one thousand dollars. Take away the price and the famous name. What remains is a son, far from home, missing his mother.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 9,
+      "duration": 9,
+      "narration": "Elvis Presley put his grief on one sheet of lined paper, and a friend from Memphis kept it for forty-nine years.",
+      "visual_direction": "A single sheet of faintly lined 1950s writing paper lies folded in an open wooden drawer, soft window light grazing its creases, tender and still; no readable writing. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 9,
+      "end": 16,
+      "duration": 7,
+      "narration": "The envelope was postmarked November 14, 1958. His mother, Gladys, had died three months before, to the day.",
+      "visual_direction": "A worn envelope rests on a dark wooden table in late 1958, low side light catching the blurred ring of a postmark, solemn and quiet; no readable lettering. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 3,
+      "start": 16,
+      "end": 23,
+      "duration": 7,
+      "narration": "He was twenty-three, a soldier in Friedberg, Germany. He wrote to a young friend named Frances Forbes.",
+      "visual_direction": "Rows of plain Army barracks in Friedberg, Germany, November 1958, bare trees and wet cobblestones under a low grey sky, cold and far from home. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 23,
+      "end": 33,
+      "duration": 10,
+      "narration": "“I don't know what ever made me write a letter,” he told her, “but I guess it's because I am so homesick and lonely.”",
+      "visual_direction": "A fountain pen lies beside a blank lined page on a small desk in 1958 Germany, one lamp burning against a black winter window, hushed and solitary. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 33,
+      "end": 41,
+      "duration": 8,
+      "narration": "He could hardly wait to be singing again, he wrote. To be making movies. Above all, to see “the old gang.”",
+      "visual_direction": "An acoustic guitar leans against an empty chair in a dim 1950s Memphis living room, late sun crossing the floorboards, warm and waiting. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 41,
+      "end": 48,
+      "duration": 7,
+      "narration": "And then, his mother. “I am just now realizing that she won't ever be here anymore.”",
+      "visual_direction": "An empty armchair beside a lace-curtained window in a 1950s Memphis home, pale morning light falling on the untouched cushion, aching and silent. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 7,
+      "start": 48,
+      "end": 60,
+      "duration": 12,
+      "narration": "In 2008, the letter sold for more than thirty-one thousand dollars. Take away the price and the famous name. What remains is a son, far from home, missing his mother.",
+      "visual_direction": "A lone uniformed soldier, seen small and in distant silhouette, stands on an empty German railway platform in the winter of 1958 as fog swallows the tracks, vast and mournful. Black and white documentary photograph, no faces."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "One lightly lined page; envelope postmarked November 14, 1958, return address Friedberg, Germany; addressed to Frances Forbes of Memphis",
+      "url": "https://rrauction.com/auctions/lot-detail/li/31725400336681/cat/0"
+    },
+    {
+      "claim": "Forbes wrote in 2007 that she had held on to the letter for 49 years",
+      "url": "https://rrauction.com/auctions/lot-detail/li/31725400336681/cat/0"
+    },
+    {
+      "claim": "Quotes: 'Well I don’t know what ever made me write a letter but I guess it’s because I am so homesick and lonely'; 'I can hardly wait till I am back singing and making movies and above all seeing the old gang again'; 'I guess I miss mother more over here than anything because I am just now realizing that she won’t ever be here anymore'",
+      "url": "https://rrauction.com/auctions/lot-detail/li/31725400336681/cat/0"
+    },
+    {
+      "claim": "Sold in an RR Auction sale that ended August 13, 2008, for $31,073 including buyer's premium",
+      "url": "https://rrauction.com/auctions/lot-detail/li/31725400336681/cat/0"
+    },
+    {
+      "claim": "RR Auction also reports $31,073 for a letter Elvis wrote home while serving in Germany",
+      "url": "https://content.rrauction.com/rr_icons/elvis-presley-icon-biography"
+    },
+    {
+      "claim": "Gladys Presley died August 14, 1958",
+      "url": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_Army_career"
+    },
+    {
+      "claim": "Elvis arrived in West Germany October 1, 1958; unit based at Ray Barracks, Friedberg",
+      "url": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_Army_career"
+    },
+    {
+      "claim": "Born January 8, 1935, so aged 23 in November 1958",
+      "url": "https://en.wikipedia.org/wiki/Elvis_Presley"
+    }
+  ]
+}
