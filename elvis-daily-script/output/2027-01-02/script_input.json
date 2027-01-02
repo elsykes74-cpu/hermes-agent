@@ -1,0 +1,114 @@
+{
+  "date": "2027-01-02",
+  "topic": "The night Elvis bought Graceland — he was 22 years old",
+  "grade": "A+",
+  "script": "The contract for Graceland gave Elvis Presley until eight o'clock on a Tuesday night to say yes. It began in February 1957, in a Memphis parking lot. Realtor Virginia Grant admired a pink Cadillac, and rapped on the window. Inside sat Elvis's mother, Gladys. Fans were crowding the family's home. Grant showed her a ranch house. Gladys asked for something Colonial. So Grant showed her Graceland. That March, Elvis's father signed the offer. It needed one more yes. On March nineteenth, deadline day, Elvis came to see it. He was twenty-two. He said yes. “I think I'm going to like this new home,” Gladys told a Memphis newspaper. “We'll have a lot more privacy.” She moved in that May. Less than fifteen months later, she died. Elvis kept Graceland for the rest of his life. Today, mother and son rest in the same garden, beside the house she saw first.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 7,
+      "duration": 7,
+      "narration": "The contract for Graceland gave Elvis Presley until eight o'clock on a Tuesday night to say yes.",
+      "visual_direction": "A typed contract and an uncapped fountain pen lie under a single desk lamp in a Memphis office, March 1957, a wall clock in deep shadow behind, tense and hushed; no readable writing. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 2,
+      "start": 7,
+      "end": 17,
+      "duration": 10,
+      "narration": "It began in February 1957, in a Memphis parking lot. Realtor Virginia Grant admired a pink Cadillac, and rapped on the window. Inside sat Elvis's mother, Gladys.",
+      "visual_direction": "A gleaming mid-1950s Cadillac sits alone in a Memphis department store parking lot, February 1957, pale winter sun sliding along its chrome, ordinary and fateful. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 3,
+      "start": 17,
+      "end": 24,
+      "duration": 7,
+      "narration": "Fans were crowding the family's home. Grant showed her a ranch house. Gladys asked for something Colonial.",
+      "visual_direction": "A low ranch-style house stands on open Tennessee acreage, late winter 1957, bare trees and flat grey light, plain and a little lonely. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 4,
+      "start": 24,
+      "end": 32,
+      "duration": 8,
+      "narration": "So Grant showed her Graceland. That March, Elvis's father signed the offer. It needed one more yes.",
+      "visual_direction": "Four white columns rise through bare oaks at the top of a curving drive in Memphis, March 1957, low morning light breaking across the stone, still and expectant. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 5,
+      "start": 32,
+      "end": 39,
+      "duration": 7,
+      "narration": "On March nineteenth, deadline day, Elvis came to see it. He was twenty-two. He said yes.",
+      "visual_direction": "An empty entrance hall with a tall staircase, Memphis, March 1957, an open front door throwing a long bar of afternoon light across the bare floor, quiet and momentous. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 6,
+      "start": 39,
+      "end": 48,
+      "duration": 9,
+      "narration": "“I think I'm going to like this new home,” Gladys told a Memphis newspaper. “We'll have a lot more privacy.” She moved in that May.",
+      "visual_direction": "A woman's gloves and handbag rest on a windowsill overlooking wide wooded grounds, spring 1957, soft daylight through sheer curtains, hopeful and tender. Black and white documentary photograph, no faces."
+    },
+    {
+      "scene": 7,
+      "start": 48,
+      "end": 60,
+      "duration": 12,
+      "narration": "Less than fifteen months later, she died. Elvis kept Graceland for the rest of his life. Today, mother and son rest in the same garden, beside the house she saw first.",
+      "visual_direction": "A curved brick wall and white columns enclose a small garden beside the mansion at Graceland, present day, early mist over the fountain, reverent and at peace; no readable inscriptions. Black and white documentary photograph, no faces."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Contract dated March 17, 1957: 'This offer is subject to approval by Elvis Presley, not later than 8 p. m., March 19, 1957'; signed by Vernon Presley as purchaser, Ruth Brown Moore as seller and Virginia Grant as agent",
+      "url": "https://preslaw.info/contract-for-the-purchase-of-graceland-1957"
+    },
+    {
+      "claim": "March 19, 1957 was a Tuesday (also confirmed by calendar calculation)",
+      "url": "http://www.elvis-history-blog.com/graceland.html"
+    },
+    {
+      "claim": "Realtor Virginia Grant saw a pink Cadillac outside Lowenstein's East, a Memphis department store, in February 1957, called it the most beautiful car she had ever seen, rapped on the window and met Gladys Presley",
+      "url": "https://cdispatch.com/opinions/partial-to-home-how-elvis-bought-graceland/"
+    },
+    {
+      "claim": "Fans crowded the Audubon Drive house; the family needed somewhere more private",
+      "url": "http://www.elvis-history-blog.com/graceland.html"
+    },
+    {
+      "claim": "Grant first showed a ranch house; Gladys asked, 'Don't you have anything to show us with a Colonial home?'; Grant then showed them Graceland",
+      "url": "https://cdispatch.com/opinions/partial-to-home-how-elvis-bought-graceland/"
+    },
+    {
+      "claim": "Vernon and Gladys saw Graceland first, before Elvis",
+      "url": "https://www.graceland.com/elvis-at-graceland"
+    },
+    {
+      "claim": "Elvis viewed the property on Tuesday, March 19, 1957, shown around by Virginia Grant",
+      "url": "http://www.elvis-history-blog.com/graceland.html"
+    },
+    {
+      "claim": "Elvis, 22, agreed to purchase Graceland on March 19, 1957",
+      "url": "https://www.history.com/this-day-in-history/march-19/elvis-presley-puts-a-down-payment-on-graceland"
+    },
+    {
+      "claim": "Gladys to the Memphis Press-Scimitar: 'I think I'm going to like this new home. We'll have a lot more privacy, and a lot more room to put some of the things we have accumulated over the last few years.' (trimmed in script)",
+      "url": "http://www.elvis-history-blog.com/graceland.html"
+    },
+    {
+      "claim": "Elvis's parents and grandmother moved in May 16, 1957",
+      "url": "https://www.graceland.com/elvis-at-graceland"
+    },
+    {
+      "claim": "Gladys Presley died August 14, 1958 (455 days after May 16, 1957; fifteen months would be August 16)",
+      "url": "https://bestclassicbands.com/gladys-presley-death-8-14-155/"
+    },
+    {
+      "claim": "Elvis lived at Graceland from 1957 until his death there in 1977; he and his parents are buried in the Meditation Garden next to the mansion",
+      "url": "https://en.wikipedia.org/wiki/Graceland"
+    }
+  ]
+}
